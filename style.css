@@ -1,0 +1,172 @@
+* {
+    font-family: "Archivo", sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+.caixa-roxa{
+    display: flex;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #d1d1d6;
+}
+
+ul{
+    display: flex;
+    gap: 100px;
+    list-style: none;
+    margin-left: 50px;
+   
+    
+}
+
+
+li{
+font-size: 12px;
+font-weight: 400;
+color: #626262;
+cursor: pointer;
+
+
+}
+
+li:hover{
+    color: rgb(0, 0, 0);
+    transition: 0.4s;
+    transform: scale(1.1) translateY(-4px);
+}
+
+
+.caixa-azul {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+    align-items: center;
+}
+
+.titulo-iPhone {
+    font-size: 30px;
+
+}
+
+
+.titulo-secundario {
+    font-size: 40px;
+    font-family: "Archivo Narrow", sans-serif;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+.paragrafo {
+    font-size: 15px;
+    margin-bottom: 25px;
+
+
+}
+
+.preco {
+    font-size: 15px;
+    color: #626262;
+    font-weight: 300;
+    margin-bottom: 25px;
+
+
+}
+
+
+.logo {
+    height: 20px;
+  
+}
+
+.botao:hover {
+    background-color: #005bb5;
+    transition: 0.3s;
+    transform: scale(1.1) translateY(-5px);
+    opacity: 0.8;
+}
+
+.botao {
+    background-color: #0071e3;
+    border: none;
+    border-radius: 15px;
+    color: #FFFFFF;
+    padding: 5px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.troca-cor {
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+
+}
+
+.azul {
+    background-color: #81a5c4;
+
+}
+
+.amarelo {
+    background-color: #f7e26b;
+
+}
+
+.branco {
+    background-color: #c1c1c1c1;
+
+}
+
+
+.preto {
+    background-color: #272d33;
+
+}
+
+
+
+.vermelho {
+    background-color: #b50012;
+}
+
+.roxo {
+    background-color: #ede7f1;
+
+}
+
+.escolha-cor {
+    font-size: 15px;
+    color: rgb(82, 82, 82);
+    font-weight: 500;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+
+.iphone{
+    width: 300px;
+    margin-top: 50px;
+    z-index: 99;
+
+}
+
+.circulo{
+width: 100%;
+height: 100%;
+position: absolute;
+background: #81a5c4;
+top: 0;
+left:0 ;
+clip-path:circle(600px at right 1000px) ;
+
+
+}
